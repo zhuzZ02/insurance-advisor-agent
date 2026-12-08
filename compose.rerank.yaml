@@ -1,0 +1,4 @@
+services:
+  milvus:
+    volumes:
+      - ./deploy/milvus/user.yaml:/milvus/configs/user.yaml:ro
